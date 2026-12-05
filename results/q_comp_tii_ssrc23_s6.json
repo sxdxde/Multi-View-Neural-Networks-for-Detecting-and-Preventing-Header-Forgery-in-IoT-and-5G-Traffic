@@ -1,0 +1,54 @@
+{
+ "run": "tii_ssrc23",
+ "seed": 6,
+ "n_test": 8164,
+ "HDR-DT": {
+  "benign_recall": 98.78048780487805,
+  "attack_recall": 99.9375,
+  "binary_macro_f1": 98.9207190849795
+ },
+ "HDR-RF": {
+  "benign_recall": 97.5609756097561,
+  "attack_recall": 99.91250000000001,
+  "binary_macro_f1": 98.30398713353921
+ },
+ "OCC": {
+  "benign_recall": 93.90243902439023,
+  "attack_recall": 13.8625,
+  "binary_macro_f1": 14.297639824085206
+ },
+ "header_a": {
+  "HDR-DT": 69.7289156626506,
+  "HDR-RF": 44.72891566265061,
+  "OCC": 94.27710843373494,
+  "n_reached": 664,
+  "clean_cleared": {
+   "HDR-DT": 0.1,
+   "HDR-RF": 0.15,
+   "OCC": 86.05000000000001
+  }
+ },
+ "header_b": {
+  "HDR-DT": 59.12305516265912,
+  "HDR-RF": 0.3536067892503536,
+  "OCC": 41.937765205091935,
+  "n_reached": 1414,
+  "clean_cleared": {
+   "HDR-DT": 0.1,
+   "HDR-RF": 0.15,
+   "OCC": 86.05000000000001
+  }
+ },
+ "header_m": {
+  "HDR-DT": 58.981612446958984,
+  "HDR-RF": 0.3536067892503536,
+  "OCC": 46.39321074964639,
+  "n_reached": 1414,
+  "clean_cleared": {
+   "HDR-DT": 0.1,
+   "HDR-RF": 0.15,
+   "OCC": 86.05000000000001
+  }
+ },
+ "seconds": 7
+}

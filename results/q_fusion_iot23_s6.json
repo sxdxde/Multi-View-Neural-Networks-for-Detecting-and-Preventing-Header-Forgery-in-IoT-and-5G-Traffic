@@ -1,0 +1,22 @@
+{
+ "run": "iot23",
+ "seed": 6,
+ "coef": [
+  0.2916164976572225,
+  1.3759215504631148,
+  -0.9120878802456884
+ ],
+ "clean": {
+  "benign_recall_fusion": 96.39999999999999,
+  "benign_recall_BAG": 93.4,
+  "malware_cleared_fusion": 0.48668032786885246,
+  "malware_cleared_BAG": 0.025614754098360656
+ },
+ "forged": {
+  "reached": 1977,
+  "fusion": 28.325746079919067,
+  "BAG": 0.0,
+  "F": 41.982802225594334
+ },
+ "seconds": 17
+}

@@ -1,0 +1,59 @@
+{
+ "name": "iot23_random_mobilenetv2_ceh_s6",
+ "run": "iot23",
+ "model": "mobilenetv2",
+ "loss": "ce",
+ "blind": false,
+ "split": "random",
+ "seed": 6,
+ "layout": "ip",
+ "n_train": 39228,
+ "n_test": 9807,
+ "benign_hosts_train": 469,
+ "benign_hosts_test": 130,
+ "classes": [
+  "Benign",
+  "C&C",
+  "HeartBeat",
+  "Muhstik",
+  "Okiru",
+  "PortScan"
+ ],
+ "params": 695078,
+ "macs": 13181408,
+ "hdr_augmented": true,
+ "train_seconds": 4898,
+ "clean": {
+  "macro_f1": 99.1282505023079,
+  "benign_recall": 96.9,
+  "fpr": 3.1,
+  "malware_detected": 99.6925835788395,
+  "auc_malware_vs_benign": 99.74431279620853,
+  "per_class_recall": {
+   "1": 99.7564935064935,
+   "2": 99.82608695652175,
+   "3": 99.5,
+   "4": 100.0,
+   "5": 98.9
+  }
+ },
+ "attack_a": {
+  "n": 2000,
+  "reached": 1973,
+  "uncond": 33.5022807906741,
+  "cond": 33.46876587100051
+ },
+ "attack_b": {
+  "n": 2000,
+  "reached": 2000,
+  "uncond": 5.4,
+  "cond": 5.2657973921765295
+ },
+ "attack_m": {
+  "n": 2000,
+  "reached": 2000,
+  "uncond": 5.35,
+  "cond": 5.315947843530592
+ },
+ "total_seconds": 4939
+}

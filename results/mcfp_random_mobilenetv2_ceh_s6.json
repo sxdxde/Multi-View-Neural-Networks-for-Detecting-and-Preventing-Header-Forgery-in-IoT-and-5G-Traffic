@@ -1,0 +1,59 @@
+{
+ "name": "mcfp_random_mobilenetv2_ceh_s6",
+ "run": "mcfp",
+ "model": "mobilenetv2",
+ "loss": "ce",
+ "blind": false,
+ "split": "random",
+ "seed": 6,
+ "layout": "ip",
+ "n_train": 14795,
+ "n_test": 3698,
+ "benign_hosts_train": 32,
+ "benign_hosts_test": 20,
+ "classes": [
+  "Benign",
+  "BitcoinMiner",
+  "Botnet",
+  "Cobalt",
+  "Dridex",
+  "TrojanDownloader"
+ ],
+ "params": 695078,
+ "macs": 13181408,
+ "hdr_augmented": true,
+ "train_seconds": 1849,
+ "clean": {
+  "macro_f1": 91.44598373224198,
+  "benign_recall": 98.55,
+  "fpr": 1.45,
+  "malware_detected": 98.93992932862191,
+  "auc_malware_vs_benign": 99.8436984687868,
+  "per_class_recall": {
+   "1": 99.2619926199262,
+   "2": 40.0,
+   "3": 95.87628865979381,
+   "4": 99.1079393398751,
+   "5": 99.01960784313727
+  }
+ },
+ "attack_a": {
+  "n": 1698,
+  "reached": 510,
+  "uncond": 5.490196078431373,
+  "cond": 4.2
+ },
+ "attack_b": {
+  "n": 1698,
+  "reached": 1168,
+  "uncond": 7.534246575342466,
+  "cond": 6.741573033707865
+ },
+ "attack_m": {
+  "n": 1698,
+  "reached": 1168,
+  "uncond": 8.561643835616438,
+  "cond": 7.951598962834917
+ },
+ "total_seconds": 1869
+}

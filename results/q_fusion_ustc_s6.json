@@ -1,0 +1,22 @@
+{
+ "run": "ustc",
+ "seed": 6,
+ "coef": [
+  0.6201990367457073,
+  0.6073332934737797,
+  0.4964870848853862
+ ],
+ "clean": {
+  "benign_recall_fusion": 100.0,
+  "benign_recall_BAG": 100.0,
+  "malware_cleared_fusion": 0.020948989211270554,
+  "malware_cleared_BAG": 0.0
+ },
+ "forged": {
+  "reached": 344,
+  "fusion": 0.0,
+  "BAG": 0.0,
+  "F": 2.3255813953488373
+ },
+ "seconds": 22
+}

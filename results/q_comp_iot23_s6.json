@@ -1,0 +1,54 @@
+{
+ "run": "iot23",
+ "seed": 6,
+ "n_test": 9807,
+ "HDR-DT": {
+  "benign_recall": 97.2,
+  "attack_recall": 99.88471884206481,
+  "binary_macro_f1": 98.9703177458695
+ },
+ "HDR-RF": {
+  "benign_recall": 97.0,
+  "attack_recall": 99.97438196490329,
+  "binary_macro_f1": 99.01579215625031
+ },
+ "OCC": {
+  "benign_recall": 95.8,
+  "attack_recall": 47.80325349045728,
+  "binary_macro_f1": 56.08572398831245
+ },
+ "header_a": {
+  "HDR-DT": 42.37202230106437,
+  "HDR-RF": 40.750126710593,
+  "OCC": 47.03497212366954,
+  "n_reached": 1973,
+  "clean_cleared": {
+   "HDR-DT": 0.1,
+   "HDR-RF": 0.0,
+   "OCC": 52.0
+  }
+ },
+ "header_b": {
+  "HDR-DT": 84.35000000000001,
+  "HDR-RF": 30.95,
+  "OCC": 43.7,
+  "n_reached": 2000,
+  "clean_cleared": {
+   "HDR-DT": 0.1,
+   "HDR-RF": 0.0,
+   "OCC": 52.0
+  }
+ },
+ "header_m": {
+  "HDR-DT": 84.6,
+  "HDR-RF": 30.4,
+  "OCC": 43.8,
+  "n_reached": 2000,
+  "clean_cleared": {
+   "HDR-DT": 0.1,
+   "HDR-RF": 0.0,
+   "OCC": 52.0
+  }
+ },
+ "seconds": 10
+}

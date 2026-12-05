@@ -1,0 +1,89 @@
+{
+ "run": "ciciot2022",
+ "seed": 6,
+ "n": 2000,
+ "r": {
+  "0.0": {
+   "F": 14.05,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 0.0,
+   "payload_bytes_total": 1200
+  },
+  "0.05": {
+   "F": 80.65,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 16.8199375,
+   "payload_bytes_total": 1200
+  },
+  "0.1": {
+   "F": 89.60000000000001,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 33.8911875,
+   "payload_bytes_total": 1200
+  },
+  "0.25": {
+   "F": 93.85,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 84.060375,
+   "payload_bytes_total": 1200
+  },
+  "0.5": {
+   "F": 95.85000000000001,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 169.035875,
+   "payload_bytes_total": 1200
+  },
+  "0.75": {
+   "F": 96.8,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 252.8869375,
+   "payload_bytes_total": 1200
+  },
+  "1.0": {
+   "F": 96.8,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 332.11925,
+   "payload_bytes_total": 1200
+  }
+ },
+ "decoy": {
+  "0": {
+   "F": 14.05,
+   "blind_pair": 0.05,
+   "BAG": 0.05
+  },
+  "1": {
+   "F": 17.599999999999998,
+   "blind_pair": 0.15,
+   "BAG": 0.15
+  },
+  "2": {
+   "F": 19.05,
+   "blind_pair": 0.3,
+   "BAG": 0.3
+  },
+  "3": {
+   "F": 21.95,
+   "blind_pair": 0.7000000000000001,
+   "BAG": 0.4
+  },
+  "4": {
+   "F": 35.8,
+   "blind_pair": 0.7000000000000001,
+   "BAG": 0.5
+  }
+ },
+ "clean": {
+  "BAG_benign_recall": 95.48989113530327,
+  "BAG_malware_cleared": 0.09937888198757765,
+  "F_benign_recall": 98.9113530326594
+ },
+ "seconds": 137
+}

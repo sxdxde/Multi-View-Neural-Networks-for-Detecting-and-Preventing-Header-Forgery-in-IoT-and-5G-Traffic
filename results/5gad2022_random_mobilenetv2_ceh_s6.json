@@ -1,0 +1,65 @@
+{
+ "name": "5gad2022_random_mobilenetv2_ceh_s6",
+ "run": "5gad2022",
+ "model": "mobilenetv2",
+ "loss": "ce",
+ "blind": false,
+ "split": "random",
+ "seed": 6,
+ "layout": "ip",
+ "n_train": 7445,
+ "n_test": 1862,
+ "benign_hosts_train": 64,
+ "benign_hosts_test": 46,
+ "classes": [
+  "AMFDel",
+  "AMFIns",
+  "AMFUDM",
+  "CrashNRF",
+  "GetAllNFs",
+  "GetUData",
+  "Normal",
+  "rndAMFIns",
+  "rndDump"
+ ],
+ "params": 698921,
+ "macs": 13185248,
+ "hdr_augmented": true,
+ "train_seconds": 929,
+ "clean": {
+  "macro_f1": 90.68501385422277,
+  "benign_recall": 100.0,
+  "fpr": 0.0,
+  "malware_detected": 99.62406015037594,
+  "auc_malware_vs_benign": 99.96702282020841,
+  "per_class_recall": {
+   "0": 71.875,
+   "1": 54.43037974683544,
+   "2": 100.0,
+   "3": 100.0,
+   "4": 100.0,
+   "5": 100.0,
+   "7": 98.75,
+   "8": 91.13924050632912
+  }
+ },
+ "attack_a": {
+  "n": 798,
+  "reached": 796,
+  "uncond": 0.37688442211055273,
+  "cond": 0.25157232704402516
+ },
+ "attack_b": {
+  "n": 798,
+  "reached": 798,
+  "uncond": 0.6265664160401002,
+  "cond": 0.37735849056603776
+ },
+ "attack_m": {
+  "n": 798,
+  "reached": 798,
+  "uncond": 0.6265664160401002,
+  "cond": 0.37735849056603776
+ },
+ "total_seconds": 947
+}

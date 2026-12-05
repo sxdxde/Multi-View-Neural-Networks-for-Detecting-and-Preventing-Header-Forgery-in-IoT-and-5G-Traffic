@@ -1,0 +1,57 @@
+{
+ "name": "tii_ssrc23_random_mobilenetv2_ceh_s6",
+ "run": "tii_ssrc23",
+ "model": "mobilenetv2",
+ "loss": "ce",
+ "blind": false,
+ "split": "random",
+ "seed": 6,
+ "layout": "ip",
+ "n_train": 32655,
+ "n_test": 8164,
+ "benign_hosts_train": 11,
+ "benign_hosts_test": 11,
+ "classes": [
+  "Benign",
+  "Bruteforce",
+  "DoS",
+  "Mirai",
+  "Recon"
+ ],
+ "params": 693797,
+ "macs": 13180128,
+ "hdr_augmented": true,
+ "train_seconds": 4076,
+ "clean": {
+  "macro_f1": 99.2779659811199,
+  "benign_recall": 97.5609756097561,
+  "fpr": 2.4390243902439024,
+  "malware_detected": 99.9375,
+  "auc_malware_vs_benign": 99.43205030487806,
+  "per_class_recall": {
+   "1": 99.8,
+   "2": 99.8,
+   "3": 99.8,
+   "4": 99.7
+  }
+ },
+ "attack_a": {
+  "n": 2000,
+  "reached": 664,
+  "uncond": 69.27710843373494,
+  "cond": 69.27710843373494
+ },
+ "attack_b": {
+  "n": 2000,
+  "reached": 1414,
+  "uncond": 0.0,
+  "cond": 0.0
+ },
+ "attack_m": {
+  "n": 2000,
+  "reached": 1414,
+  "uncond": 0.3536067892503536,
+  "cond": 0.3536067892503536
+ },
+ "total_seconds": 4105
+}

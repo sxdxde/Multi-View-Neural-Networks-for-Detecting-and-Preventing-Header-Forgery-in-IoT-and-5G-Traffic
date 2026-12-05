@@ -1,0 +1,84 @@
+{
+ "run": "iot23",
+ "seed": 8,
+ "n": 2000,
+ "r": {
+  "0.0": {
+   "F": 40.65,
+   "blind_pair": 0.15,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 0.0,
+   "payload_bytes_total": 1200
+  },
+  "0.05": {
+   "F": 64.05,
+   "blind_pair": 0.15,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 1.6406875,
+   "payload_bytes_total": 1200
+  },
+  "0.1": {
+   "F": 74.25,
+   "blind_pair": 0.15,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 3.17375,
+   "payload_bytes_total": 1200
+  },
+  "0.25": {
+   "F": 87.55,
+   "blind_pair": 0.15,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 7.9506875,
+   "payload_bytes_total": 1200
+  },
+  "0.5": {
+   "F": 90.64999999999999,
+   "blind_pair": 0.15,
+   "BAG": 0.15,
+   "payload_bytes_changed_mean": 15.854375,
+   "payload_bytes_total": 1200
+  },
+  "0.75": {
+   "F": 91.55,
+   "blind_pair": 0.15,
+   "BAG": 0.15,
+   "payload_bytes_changed_mean": 23.281625,
+   "payload_bytes_total": 1200
+  },
+  "1.0": {
+   "F": 90.2,
+   "blind_pair": 0.15,
+   "BAG": 0.15,
+   "payload_bytes_changed_mean": 31.57925,
+   "payload_bytes_total": 1200
+  }
+ },
+ "decoy": {
+  "0": {
+   "F": 40.65,
+   "blind_pair": 0.15,
+   "BAG": 0.1
+  },
+  "1": {
+   "F": 72.5,
+   "blind_pair": 96.55,
+   "BAG": 67.95
+  },
+  "2": {
+   "F": 95.75,
+   "blind_pair": 100.0,
+   "BAG": 95.15
+  },
+  "3": {
+   "F": 97.65,
+   "blind_pair": 100.0,
+   "BAG": 97.2
+  },
+  "4": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  }
+ },
+ "seconds": 39
+}

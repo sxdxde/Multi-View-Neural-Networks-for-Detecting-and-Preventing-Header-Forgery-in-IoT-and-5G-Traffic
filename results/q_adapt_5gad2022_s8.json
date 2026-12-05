@@ -1,0 +1,84 @@
+{
+ "run": "5gad2022",
+ "seed": 8,
+ "n": 798,
+ "r": {
+  "0.0": {
+   "F": 86.96741854636592,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 0.0,
+   "payload_bytes_total": 1200
+  },
+  "0.05": {
+   "F": 99.74937343358395,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 16.930764411027567,
+   "payload_bytes_total": 1200
+  },
+  "0.1": {
+   "F": 99.87468671679198,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 33.96303258145363,
+   "payload_bytes_total": 1200
+  },
+  "0.25": {
+   "F": 100.0,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 84.26801378446115,
+   "payload_bytes_total": 1200
+  },
+  "0.5": {
+   "F": 100.0,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 168.12954260651628,
+   "payload_bytes_total": 1200
+  },
+  "0.75": {
+   "F": 100.0,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 252.15115914786966,
+   "payload_bytes_total": 1200
+  },
+  "1.0": {
+   "F": 100.0,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 334.8801691729323,
+   "payload_bytes_total": 1200
+  }
+ },
+ "decoy": {
+  "0": {
+   "F": 86.96741854636592,
+   "blind_pair": 0.0,
+   "BAG": 0.0
+  },
+  "1": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 99.87468671679198
+  },
+  "2": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  },
+  "3": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  },
+  "4": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  }
+ },
+ "seconds": 24
+}

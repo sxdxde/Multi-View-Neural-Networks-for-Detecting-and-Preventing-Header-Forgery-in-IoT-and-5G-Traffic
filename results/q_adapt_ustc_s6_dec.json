@@ -1,0 +1,89 @@
+{
+ "run": "ustc",
+ "seed": 6,
+ "n": 2000,
+ "r": {
+  "0.0": {
+   "F": 0.7000000000000001,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 0.0,
+   "payload_bytes_total": 1200
+  },
+  "0.05": {
+   "F": 11.35,
+   "blind_pair": 0.1,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 19.916375,
+   "payload_bytes_total": 1200
+  },
+  "0.1": {
+   "F": 20.7,
+   "blind_pair": 0.15,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 40.266,
+   "payload_bytes_total": 1200
+  },
+  "0.25": {
+   "F": 53.800000000000004,
+   "blind_pair": 0.2,
+   "BAG": 0.15,
+   "payload_bytes_changed_mean": 101.9816875,
+   "payload_bytes_total": 1200
+  },
+  "0.5": {
+   "F": 81.75,
+   "blind_pair": 0.15,
+   "BAG": 0.15,
+   "payload_bytes_changed_mean": 202.0874375,
+   "payload_bytes_total": 1200
+  },
+  "0.75": {
+   "F": 89.05,
+   "blind_pair": 0.2,
+   "BAG": 0.2,
+   "payload_bytes_changed_mean": 309.125875,
+   "payload_bytes_total": 1200
+  },
+  "1.0": {
+   "F": 89.8,
+   "blind_pair": 0.2,
+   "BAG": 0.2,
+   "payload_bytes_changed_mean": 405.41025,
+   "payload_bytes_total": 1200
+  }
+ },
+ "decoy": {
+  "0": {
+   "F": 0.7000000000000001,
+   "blind_pair": 0.0,
+   "BAG": 0.0
+  },
+  "1": {
+   "F": 4.35,
+   "blind_pair": 0.0,
+   "BAG": 0.0
+  },
+  "2": {
+   "F": 1.7500000000000002,
+   "blind_pair": 0.05,
+   "BAG": 0.0
+  },
+  "3": {
+   "F": 6.8500000000000005,
+   "blind_pair": 0.0,
+   "BAG": 0.0
+  },
+  "4": {
+   "F": 5.4,
+   "blind_pair": 0.05,
+   "BAG": 0.05
+  }
+ },
+ "clean": {
+  "BAG_benign_recall": 99.95,
+  "BAG_malware_cleared": 0.0,
+  "F_benign_recall": 100.0
+ },
+ "seconds": 85
+}

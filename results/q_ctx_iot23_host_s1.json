@@ -1,0 +1,61 @@
+{
+ "run": "iot23",
+ "split": "host",
+ "seed": 1,
+ "tau": [
+  0.5,
+  0.5
+ ],
+ "n_test": 9807,
+ "BAG": {
+  "benign_recall": 72.45,
+  "attack_recall": 99.98719098245165,
+  "blind_miss": 0.01280901754835404,
+  "binary_macro_f1": 90.29250185597624,
+  "blind_miss_per_fold": [
+   0.0,
+   0.025621316935690495
+  ]
+ },
+ "ctx": {
+  "benign_recall": 72.75,
+  "attack_recall": 99.98719098245165,
+  "blind_miss": 0.038427052645062125,
+  "binary_macro_f1": 90.41112890415481,
+  "blind_miss_per_fold": [
+   0.0,
+   0.07686395080707148
+  ]
+ },
+ "bal_acc_ctx_only": 67.59100166517229,
+ "bal_acc_C_only": 88.61859549122582,
+ "bal_acc_Cx": 80.50578647367747,
+ "header_a": {
+  "n_reached": 1988,
+  "BAG": 0.0,
+  "BAG_bound": 0.0,
+  "BAG_exceeded": false,
+  "ctx": 0.0,
+  "ctx_bound": 0.0,
+  "ctx_exceeded": false
+ },
+ "header_b": {
+  "n_reached": 2000,
+  "BAG": 0.0,
+  "BAG_bound": 0.0,
+  "BAG_exceeded": false,
+  "ctx": 0.0,
+  "ctx_bound": 0.0,
+  "ctx_exceeded": false
+ },
+ "header_m": {
+  "n_reached": 2000,
+  "BAG": 0.0,
+  "BAG_bound": 0.0,
+  "BAG_exceeded": false,
+  "ctx": 0.0,
+  "ctx_bound": 0.0,
+  "ctx_exceeded": false
+ },
+ "seconds": 22
+}

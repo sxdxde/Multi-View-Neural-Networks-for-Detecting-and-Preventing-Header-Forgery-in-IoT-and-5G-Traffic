@@ -1,0 +1,22 @@
+{
+ "run": "mcfp",
+ "seed": 6,
+ "coef": [
+  0.11391569784882083,
+  0.2239199680237589,
+  0.6981710639206118
+ ],
+ "clean": {
+  "benign_recall_fusion": 99.9,
+  "benign_recall_BAG": 96.0,
+  "malware_cleared_fusion": 0.23557126030624262,
+  "malware_cleared_BAG": 0.11778563015312131
+ },
+ "forged": {
+  "reached": 241,
+  "fusion": 0.0,
+  "BAG": 0.0,
+  "F": 97.5103734439834
+ },
+ "seconds": 9
+}

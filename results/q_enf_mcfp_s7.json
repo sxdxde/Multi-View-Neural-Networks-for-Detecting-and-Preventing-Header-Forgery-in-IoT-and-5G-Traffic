@@ -1,0 +1,44 @@
+{
+ "run": "mcfp",
+ "seed": 7,
+ "tau": [
+  0.5,
+  0.5
+ ],
+ "n_test": 3698,
+ "delta": 0.01,
+ "clean": {
+  "malware_blocked": 99.2343934040047,
+  "malware_restricted": 0.6478209658421673,
+  "malware_allowed": 0.11778563015312131,
+  "benign_blocked": 0.15,
+  "benign_restricted": 3.45,
+  "benign_allowed": 96.39999999999999,
+  "dropin_benign_blocked": 3.5999999999999996,
+  "dropin_malware_blocked": 99.88221436984688,
+  "F_only_malware_blocked": 97.7620730270907,
+  "F_only_benign_blocked": 1.95
+ },
+ "header_a": {
+  "n_reached": 519,
+  "blind_BLOCK_stays_blocked": 98.84393063583815,
+  "blind_BLOCK_clean_blocked": 98.84393063583815,
+  "dropin_BAG_stays_blocked": 100.0,
+  "F_only_stays_blocked": 25.818882466281313
+ },
+ "header_b": {
+  "n_reached": 1187,
+  "blind_BLOCK_stays_blocked": 99.49452401010952,
+  "blind_BLOCK_clean_blocked": 99.49452401010952,
+  "dropin_BAG_stays_blocked": 100.0,
+  "F_only_stays_blocked": 0.16849199663016007
+ },
+ "header_m": {
+  "n_reached": 1187,
+  "blind_BLOCK_stays_blocked": 99.49452401010952,
+  "blind_BLOCK_clean_blocked": 99.49452401010952,
+  "dropin_BAG_stays_blocked": 100.0,
+  "F_only_stays_blocked": 0.16849199663016007
+ },
+ "seconds": 21
+}

@@ -1,0 +1,22 @@
+{
+ "run": "nidd",
+ "seed": 6,
+ "coef": [
+  0.472506422082727,
+  0.9162384011768956,
+  0.3328773122223619
+ ],
+ "clean": {
+  "benign_recall_fusion": 100.0,
+  "benign_recall_BAG": 97.60479041916167,
+  "malware_cleared_fusion": 0.16059097478721696,
+  "malware_cleared_BAG": 0.0
+ },
+ "forged": {
+  "reached": 616,
+  "fusion": 3.571428571428571,
+  "BAG": 0.0,
+  "F": 99.35064935064936
+ },
+ "seconds": 18
+}

@@ -1,0 +1,61 @@
+{
+ "run": "tii_ssrc23",
+ "split": "host",
+ "seed": 2,
+ "tau": [
+  0.5,
+  0.5
+ ],
+ "n_test": 8379,
+ "BAG": {
+  "benign_recall": 21.372031662269126,
+  "attack_recall": 100.0,
+  "blind_miss": 0.0125,
+  "binary_macro_f1": 66.69447304817342,
+  "blind_miss_per_fold": [
+   0.0,
+   0.025
+  ]
+ },
+ "ctx": {
+  "benign_recall": 32.189973614775724,
+  "attack_recall": 100.0,
+  "blind_miss": 0.025,
+  "binary_macro_f1": 73.5608686668,
+  "blind_miss_per_fold": [
+   0.0,
+   0.05
+  ]
+ },
+ "bal_acc_ctx_only": 79.47358179419524,
+ "bal_acc_C_only": 71.44145778364116,
+ "bal_acc_Cx": 72.01916226912928,
+ "header_a": {
+  "n_reached": 721,
+  "BAG": 0.0,
+  "BAG_bound": 0.0,
+  "BAG_exceeded": false,
+  "ctx": 0.0,
+  "ctx_bound": 0.0,
+  "ctx_exceeded": false
+ },
+ "header_b": {
+  "n_reached": 1413,
+  "BAG": 0.0,
+  "BAG_bound": 0.0,
+  "BAG_exceeded": false,
+  "ctx": 0.0,
+  "ctx_bound": 0.0,
+  "ctx_exceeded": false
+ },
+ "header_m": {
+  "n_reached": 1413,
+  "BAG": 0.0,
+  "BAG_bound": 0.0,
+  "BAG_exceeded": false,
+  "ctx": 0.0,
+  "ctx_bound": 0.0,
+  "ctx_exceeded": false
+ },
+ "seconds": 18
+}

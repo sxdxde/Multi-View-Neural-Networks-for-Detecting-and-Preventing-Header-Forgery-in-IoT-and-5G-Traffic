@@ -1,0 +1,84 @@
+{
+ "run": "ciciot2022",
+ "seed": 6,
+ "n": 2000,
+ "r": {
+  "0.0": {
+   "F": 10.8,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 0.0,
+   "payload_bytes_total": 1200
+  },
+  "0.05": {
+   "F": 85.6,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 16.8199375,
+   "payload_bytes_total": 1200
+  },
+  "0.1": {
+   "F": 98.1,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 33.8911875,
+   "payload_bytes_total": 1200
+  },
+  "0.25": {
+   "F": 99.8,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 84.060375,
+   "payload_bytes_total": 1200
+  },
+  "0.5": {
+   "F": 99.9,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 169.035875,
+   "payload_bytes_total": 1200
+  },
+  "0.75": {
+   "F": 100.0,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 252.8869375,
+   "payload_bytes_total": 1200
+  },
+  "1.0": {
+   "F": 100.0,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 332.11925,
+   "payload_bytes_total": 1200
+  }
+ },
+ "decoy": {
+  "0": {
+   "F": 10.8,
+   "blind_pair": 0.05,
+   "BAG": 0.05
+  },
+  "1": {
+   "F": 99.85000000000001,
+   "blind_pair": 100.0,
+   "BAG": 99.7
+  },
+  "2": {
+   "F": 99.95,
+   "blind_pair": 99.9,
+   "BAG": 99.7
+  },
+  "3": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  },
+  "4": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  }
+ },
+ "seconds": 38
+}

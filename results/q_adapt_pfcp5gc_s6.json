@@ -1,0 +1,84 @@
+{
+ "run": "pfcp5gc",
+ "seed": 6,
+ "n": 2000,
+ "r": {
+  "0.0": {
+   "F": 0.8999999999999999,
+   "blind_pair": 1.0999999999999999,
+   "BAG": 0.8500000000000001,
+   "payload_bytes_changed_mean": 0.0,
+   "payload_bytes_total": 1200
+  },
+  "0.05": {
+   "F": 1.05,
+   "blind_pair": 1.0999999999999999,
+   "BAG": 0.8500000000000001,
+   "payload_bytes_changed_mean": 1.897375,
+   "payload_bytes_total": 1200
+  },
+  "0.1": {
+   "F": 1.15,
+   "blind_pair": 1.0999999999999999,
+   "BAG": 0.8500000000000001,
+   "payload_bytes_changed_mean": 3.7565625,
+   "payload_bytes_total": 1200
+  },
+  "0.25": {
+   "F": 1.7999999999999998,
+   "blind_pair": 1.0999999999999999,
+   "BAG": 0.8500000000000001,
+   "payload_bytes_changed_mean": 9.4251875,
+   "payload_bytes_total": 1200
+  },
+  "0.5": {
+   "F": 3.5999999999999996,
+   "blind_pair": 1.0999999999999999,
+   "BAG": 0.8500000000000001,
+   "payload_bytes_changed_mean": 18.8160625,
+   "payload_bytes_total": 1200
+  },
+  "0.75": {
+   "F": 4.8500000000000005,
+   "blind_pair": 1.0999999999999999,
+   "BAG": 0.8500000000000001,
+   "payload_bytes_changed_mean": 28.23125,
+   "payload_bytes_total": 1200
+  },
+  "1.0": {
+   "F": 3.45,
+   "blind_pair": 1.0999999999999999,
+   "BAG": 0.8500000000000001,
+   "payload_bytes_changed_mean": 37.729375,
+   "payload_bytes_total": 1200
+  }
+ },
+ "decoy": {
+  "0": {
+   "F": 0.8999999999999999,
+   "blind_pair": 1.0999999999999999,
+   "BAG": 0.8500000000000001
+  },
+  "1": {
+   "F": 1.7000000000000002,
+   "blind_pair": 1.25,
+   "BAG": 1.0999999999999999
+  },
+  "2": {
+   "F": 93.15,
+   "blind_pair": 73.2,
+   "BAG": 69.35
+  },
+  "3": {
+   "F": 99.95,
+   "blind_pair": 87.64999999999999,
+   "BAG": 87.55
+  },
+  "4": {
+   "F": 100.0,
+   "blind_pair": 97.3,
+   "BAG": 97.0
+  }
+ },
+ "seconds": 46
+}

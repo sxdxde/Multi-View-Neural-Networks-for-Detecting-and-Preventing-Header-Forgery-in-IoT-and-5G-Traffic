@@ -1,0 +1,84 @@
+{
+ "run": "nidd",
+ "seed": 7,
+ "n": 2000,
+ "r": {
+  "0.0": {
+   "F": 29.95,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 0.0,
+   "payload_bytes_total": 1200
+  },
+  "0.05": {
+   "F": 98.85000000000001,
+   "blind_pair": 0.25,
+   "BAG": 0.25,
+   "payload_bytes_changed_mean": 23.9086875,
+   "payload_bytes_total": 1200
+  },
+  "0.1": {
+   "F": 99.65,
+   "blind_pair": 0.25,
+   "BAG": 0.25,
+   "payload_bytes_changed_mean": 47.6460625,
+   "payload_bytes_total": 1200
+  },
+  "0.25": {
+   "F": 99.75,
+   "blind_pair": 0.25,
+   "BAG": 0.25,
+   "payload_bytes_changed_mean": 119.6450625,
+   "payload_bytes_total": 1200
+  },
+  "0.5": {
+   "F": 100.0,
+   "blind_pair": 0.25,
+   "BAG": 0.25,
+   "payload_bytes_changed_mean": 234.7878125,
+   "payload_bytes_total": 1200
+  },
+  "0.75": {
+   "F": 99.95,
+   "blind_pair": 0.25,
+   "BAG": 0.25,
+   "payload_bytes_changed_mean": 357.1278125,
+   "payload_bytes_total": 1200
+  },
+  "1.0": {
+   "F": 99.95,
+   "blind_pair": 0.25,
+   "BAG": 0.25,
+   "payload_bytes_changed_mean": 479.01575,
+   "payload_bytes_total": 1200
+  }
+ },
+ "decoy": {
+  "0": {
+   "F": 29.95,
+   "blind_pair": 0.0,
+   "BAG": 0.0
+  },
+  "1": {
+   "F": 100.0,
+   "blind_pair": 88.6,
+   "BAG": 88.5
+  },
+  "2": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  },
+  "3": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  },
+  "4": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  }
+ },
+ "seconds": 45
+}

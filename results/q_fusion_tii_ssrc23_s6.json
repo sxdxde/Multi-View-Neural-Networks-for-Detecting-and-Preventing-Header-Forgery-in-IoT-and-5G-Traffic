@@ -1,0 +1,22 @@
+{
+ "run": "tii_ssrc23",
+ "seed": 6,
+ "coef": [
+  1.1828467131716605,
+  -0.0408636866017812,
+  1.7747238055079082
+ ],
+ "clean": {
+  "benign_recall_fusion": 98.78048780487805,
+  "benign_recall_BAG": 92.6829268292683,
+  "malware_cleared_fusion": 0.0,
+  "malware_cleared_BAG": 0.0
+ },
+ "forged": {
+  "reached": 668,
+  "fusion": 67.51497005988024,
+  "BAG": 0.0,
+  "F": 68.26347305389223
+ },
+ "seconds": 13
+}

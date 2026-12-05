@@ -1,0 +1,54 @@
+{
+ "run": "nidd",
+ "seed": 8,
+ "n_test": 13455,
+ "HDR-DT": {
+  "benign_recall": 100.0,
+  "attack_recall": 100.0,
+  "binary_macro_f1": 100.0
+ },
+ "HDR-RF": {
+  "benign_recall": 100.0,
+  "attack_recall": 100.0,
+  "binary_macro_f1": 100.0
+ },
+ "OCC": {
+  "benign_recall": 94.311377245509,
+  "attack_recall": 0.0,
+  "binary_macro_f1": 6.5625
+ },
+ "header_a": {
+  "HDR-DT": 100.0,
+  "HDR-RF": 99.84591679506933,
+  "OCC": 100.0,
+  "n_reached": 649,
+  "clean_cleared": {
+   "HDR-DT": 0.0,
+   "HDR-RF": 0.0,
+   "OCC": 100.0
+  }
+ },
+ "header_b": {
+  "HDR-DT": 100.0,
+  "HDR-RF": 99.2371705963939,
+  "OCC": 100.0,
+  "n_reached": 1442,
+  "clean_cleared": {
+   "HDR-DT": 0.0,
+   "HDR-RF": 0.0,
+   "OCC": 100.0
+  }
+ },
+ "header_m": {
+  "HDR-DT": 100.0,
+  "HDR-RF": 99.93065187239945,
+  "OCC": 100.0,
+  "n_reached": 1442,
+  "clean_cleared": {
+   "HDR-DT": 0.0,
+   "HDR-RF": 0.0,
+   "OCC": 100.0
+  }
+ },
+ "seconds": 8
+}

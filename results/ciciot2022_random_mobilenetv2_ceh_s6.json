@@ -1,0 +1,55 @@
+{
+ "name": "ciciot2022_random_mobilenetv2_ceh_s6",
+ "run": "ciciot2022",
+ "model": "mobilenetv2",
+ "loss": "ce",
+ "blind": false,
+ "split": "random",
+ "seed": 6,
+ "layout": "ip",
+ "n_train": 18671,
+ "n_test": 4668,
+ "benign_hosts_train": 138,
+ "benign_hosts_test": 92,
+ "classes": [
+  "Benign",
+  "Flood",
+  "Hydra",
+  "Nmap"
+ ],
+ "params": 692516,
+ "macs": 13178848,
+ "hdr_augmented": true,
+ "train_seconds": 4209,
+ "clean": {
+  "macro_f1": 98.72101036206126,
+  "benign_recall": 99.37791601866252,
+  "fpr": 0.6220839813374806,
+  "malware_detected": 99.92546583850931,
+  "auc_malware_vs_benign": 99.99374052143001,
+  "per_class_recall": {
+   "1": 99.75,
+   "2": 100.0,
+   "3": 99.5
+  }
+ },
+ "attack_a": {
+  "n": 2000,
+  "reached": 377,
+  "uncond": 5.305039787798409,
+  "cond": 5.305039787798409
+ },
+ "attack_b": {
+  "n": 2000,
+  "reached": 1979,
+  "uncond": 0.25265285497726125,
+  "cond": 0.25265285497726125
+ },
+ "attack_m": {
+  "n": 2000,
+  "reached": 1979,
+  "uncond": 0.15159171298635674,
+  "cond": 0.15159171298635674
+ },
+ "total_seconds": 4244
+}

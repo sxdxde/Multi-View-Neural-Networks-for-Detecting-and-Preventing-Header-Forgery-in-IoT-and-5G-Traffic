@@ -1,0 +1,84 @@
+{
+ "run": "tii_ssrc23",
+ "seed": 8,
+ "n": 2000,
+ "r": {
+  "0.0": {
+   "F": 23.150000000000002,
+   "blind_pair": 0.0,
+   "BAG": 0.0,
+   "payload_bytes_changed_mean": 0.0,
+   "payload_bytes_total": 1200
+  },
+  "0.05": {
+   "F": 64.64999999999999,
+   "blind_pair": 0.1,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 25.5480625,
+   "payload_bytes_total": 1200
+  },
+  "0.1": {
+   "F": 90.3,
+   "blind_pair": 0.05,
+   "BAG": 0.05,
+   "payload_bytes_changed_mean": 51.2284375,
+   "payload_bytes_total": 1200
+  },
+  "0.25": {
+   "F": 97.5,
+   "blind_pair": 0.1,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 127.611625,
+   "payload_bytes_total": 1200
+  },
+  "0.5": {
+   "F": 99.45,
+   "blind_pair": 0.1,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 256.544625,
+   "payload_bytes_total": 1200
+  },
+  "0.75": {
+   "F": 99.85000000000001,
+   "blind_pair": 0.1,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 379.8551875,
+   "payload_bytes_total": 1200
+  },
+  "1.0": {
+   "F": 99.9,
+   "blind_pair": 0.1,
+   "BAG": 0.1,
+   "payload_bytes_changed_mean": 509.123625,
+   "payload_bytes_total": 1200
+  }
+ },
+ "decoy": {
+  "0": {
+   "F": 23.150000000000002,
+   "blind_pair": 0.0,
+   "BAG": 0.0
+  },
+  "1": {
+   "F": 65.14999999999999,
+   "blind_pair": 62.74999999999999,
+   "BAG": 10.4
+  },
+  "2": {
+   "F": 94.8,
+   "blind_pair": 91.10000000000001,
+   "BAG": 66.4
+  },
+  "3": {
+   "F": 99.45,
+   "blind_pair": 95.45,
+   "BAG": 88.25
+  },
+  "4": {
+   "F": 100.0,
+   "blind_pair": 100.0,
+   "BAG": 100.0
+  }
+ },
+ "seconds": 36
+}

@@ -1,0 +1,22 @@
+{
+ "run": "ciciot2022",
+ "seed": 6,
+ "coef": [
+  0.3223841653511853,
+  0.18944964905457534,
+  0.8610641811389639
+ ],
+ "clean": {
+  "benign_recall_fusion": 100.0,
+  "benign_recall_BAG": 98.75776397515527,
+  "malware_cleared_fusion": 0.04967709885742673,
+  "malware_cleared_BAG": 0.04967709885742673
+ },
+ "forged": {
+  "reached": 326,
+  "fusion": 0.0,
+  "BAG": 0.0,
+  "F": 95.70552147239265
+ },
+ "seconds": 13
+}

@@ -1,0 +1,37 @@
+{
+ "run": "sage5g_pfcp",
+ "seed": 6,
+ "tau": [
+  1.01,
+  1.01
+ ],
+ "n_test": 722,
+ "delta": 0.01,
+ "clean": {
+  "malware_blocked": 0.0,
+  "malware_restricted": 98.05194805194806,
+  "malware_allowed": 1.948051948051948,
+  "benign_blocked": 0.0,
+  "benign_restricted": 0.35211267605633806,
+  "benign_allowed": 99.64788732394366,
+  "dropin_benign_blocked": 0.35211267605633806,
+  "dropin_malware_blocked": 98.05194805194806,
+  "F_only_malware_blocked": 98.05194805194806,
+  "F_only_benign_blocked": 0.0
+ },
+ "header_a": {
+  "n_reached": 22,
+  "blind_BLOCK_stays_blocked": 0.0,
+  "blind_BLOCK_clean_blocked": 0.0,
+  "dropin_BAG_stays_blocked": 90.9090909090909,
+  "F_only_stays_blocked": 86.36363636363636
+ },
+ "header_b": {
+  "n_reached": 154,
+  "blind_BLOCK_stays_blocked": 0.0,
+  "blind_BLOCK_clean_blocked": 0.0,
+  "dropin_BAG_stays_blocked": 98.05194805194806,
+  "F_only_stays_blocked": 62.33766233766234
+ },
+ "seconds": 6
+}

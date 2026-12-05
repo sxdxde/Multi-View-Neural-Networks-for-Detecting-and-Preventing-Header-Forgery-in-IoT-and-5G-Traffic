@@ -1,0 +1,22 @@
+{
+ "run": "5gad2022",
+ "seed": 6,
+ "coef": [
+  -0.15453518790374712,
+  0.9661920387767717,
+  0.08106517275064094
+ ],
+ "clean": {
+  "benign_recall_fusion": 100.0,
+  "benign_recall_BAG": 98.68421052631578,
+  "malware_cleared_fusion": 0.0,
+  "malware_cleared_BAG": 0.0
+ },
+ "forged": {
+  "reached": 399,
+  "fusion": 0.0,
+  "BAG": 0.0,
+  "F": 97.74436090225564
+ },
+ "seconds": 7
+}
