@@ -85,7 +85,7 @@ IoT-23, CICIoT2022, Stratosphere MCFP, TII-SSRC-23, USTC-TFC2016, 5GAD-2022 (Ida
 ## Authors
 
 - Sudarshan Sudhakar ([ORCID 0009-0004-8570-4046](https://orcid.org/0009-0004-8570-4046))
-- Deetya Ashish Mehta
+- Deetya Ashish Mehta ([ORCID 0009-0009-0275-538X](https://orcid.org/0009-0009-0275-538X))
 - Bhale Pradeepkumar Gajendra ([ORCID 0000-0002-1699-966X](https://orcid.org/0000-0002-1699-966X))
 
 Department of Computer Science and Engineering, Indian Institute of Information Technology, Design and Manufacturing (IIITDM) Kancheepuram, Chennai, India.
