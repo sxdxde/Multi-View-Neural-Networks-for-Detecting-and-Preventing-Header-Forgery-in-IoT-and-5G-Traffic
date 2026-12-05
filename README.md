@@ -35,6 +35,7 @@ Extensions in the paper: a canonical reassembled view and a scan detector (closi
 |---|---|
 | Header forgery against the full model F | clears 62-100% of detected malware on 7 of 9 datasets |
 | BAG forged clearance | at most 5.99% in any of 84 (dataset, seed, attack) cells; 0 bound exceedances |
+| Certified forged clearance (Theorem 1) | 0.02-4.03% at 95% confidence against any header forger; BAG's benign recall is within 0.0-4.0 points of the ceiling of any rule blind to the editable bytes |
 | Packet duplication on 5G-NIDD | malware cleared falls from 22.3% to 0.25% at 98.6% benign recall |
 | Certified site adaptation | +8 to +41 points of benign recall on unseen hosts, blind miss at most 1% in 50 of 51 cells |
 | Graded enforcement | blocks 99.0-99.9% of malware on 7 of 10 datasets with 0-0.30% of benign flows blocked |
